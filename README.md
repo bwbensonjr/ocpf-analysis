@@ -11,6 +11,8 @@ to an exaplanatory article or website, if available.
 
 | Date | Candidate | Office | District | Incumbent | Reason |
 | --- | --- | --- | --- | --- | --- |
+| 12/1/26 | [Vikas Ronnie Raj Verma (D-Malden)](https://www.ocpf.us/Filers/Index?cpfId=19917) | City Councilor | Malden | Paul A. Condon (D-Malden) |  |
+| 11/27/26 | [Jeffrey W. Singer (U-Cambridge)](https://www.ocpf.us/Filers/Index?cpfId=19916) | City Councilor | Cambridge | Ayah Al-Zubi (D-Cambridge) |  |
 | 11/25/26 | [Liz Speakman (U-Quincy)](https://www.ocpf.us/Filers/Index?cpfId=17841) | City Councilor | Quincy | Richard C. Ash (D-Quincy) |  |
 | 11/23/26 | [William A. Flanagan (R-Fall River)](https://www.ocpf.us/Filers/Index?cpfId=15265) | Mayoral | Fall River | Paul E. Coogan (U-Fall River) |  |
 | 11/18/26 | [sumaya yeasmin (D-Cambridge)](https://www.ocpf.us/Filers/Index?cpfId=19913) | City Councilor | Cambridge | Ayah Al-Zubi (D-Cambridge) |  |

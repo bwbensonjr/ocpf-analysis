@@ -11,6 +11,7 @@ to an exaplanatory article or website, if available.
 
 | Date | Candidate | Office | District | Incumbent | Reason |
 | --- | --- | --- | --- | --- | --- |
+| 12/15/26 | [Giovanny Valencia (U-West Roxbury)](https://www.ocpf.us/Filers/Index?cpfId=19929) | City Councilor | Boston | Elizabeth A. Breadon (U-Brighton) |  |
 | 12/7/26 | [Colin Spillane (D-Somerville)](https://www.ocpf.us/Filers/Index?cpfId=19920) | City Councilor | Somerville | Jesse Clingan (D-Somerville) |  |
 | 12/1/26 | [Vikas Ronnie Raj Verma (D-Malden)](https://www.ocpf.us/Filers/Index?cpfId=19917) | City Councilor | Malden | Paul A. Condon (D-Malden) |  |
 | 11/27/26 | [Jeffrey W. Singer (U-Cambridge)](https://www.ocpf.us/Filers/Index?cpfId=19916) | City Councilor | Cambridge | Ayah Al-Zubi (D-Cambridge) |  |

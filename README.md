@@ -11,6 +11,7 @@ to an exaplanatory article or website, if available.
 
 | Date | Candidate | Office | District | Incumbent | Reason |
 | --- | --- | --- | --- | --- | --- |
+| 12/22/26 | [Jonathan Alves (D-Boston)](https://www.ocpf.us/Filers/Index?cpfId=18272) | City Councilor | Boston | Elizabeth A. Breadon (U-Brighton) |  |
 | 12/21/26 | [Steven Michael Sargent (D-Worcester)](https://www.ocpf.us/Filers/Index?cpfId=19938) | City Councilor | Worcester | Morris Bergman (D-Worcester) |  |
 | 12/21/26 | [Tony M. Gross (D-Gloucester)](https://www.ocpf.us/Filers/Index?cpfId=19936) | Mayoral | Gloucester | Paul Lundberg (U-Gloucester) |  |
 | 12/15/26 | [Giovanny Valencia (U-West Roxbury)](https://www.ocpf.us/Filers/Index?cpfId=19929) | City Councilor | Boston | Elizabeth A. Breadon (U-Brighton) |  |
